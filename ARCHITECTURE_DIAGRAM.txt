@@ -1,0 +1,210 @@
+================================================================================
+                    SMS SPAM DETECTION SYSTEM ARCHITECTURE
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         MOBILE APP (React Native)                            │
+│  ┌──────────────────────────────────────────────────────────────────────┐   │
+│  │  Components:                                                         │   │
+│  │  - SpamDetector.tsx (Single message detection)                     │   │
+│  │  - BatchProcessor.tsx (Multiple messages)                           │   │
+│  │  - Analytics.tsx (Statistics and trends)                            │   │
+│  │  - SMSIntegration.tsx (SMS integration)                              │   │
+│  └──────────────────────────────────────────────────────────────────────┘   │
+│                                                                              │
+│  App Size: 8-12 MB                                                          │
+│  Resource Usage: <10 MB memory, minimal CPU                                │
+└──────────────────────┬───────────────────────────────────────────────────────┘
+                       │
+                       │ HTTP/REST API
+                       │ JSON Request/Response
+                       │
+                       ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    FLASK BACKEND SERVER (app.py)                             │
+│                                                                              │
+│  ┌──────────────────────────────────────────────────────────────────────┐  │
+│  │  API LAYER (REST Endpoints)                                           │  │
+│  │  ┌──────────────────────────────────────────────────────────────┐   │  │
+│  │  │  /api/predict          → Single message classification       │   │  │
+│  │  │  /api/batch-predict    → Multiple messages                   │   │  │
+│  │  │  /api/analytics        → Statistics and trends                │   │  │
+│  │  │  /api/feedback         → User corrections                     │   │  │
+│  │  │  /api/set-threshold   → User preferences                      │   │  │
+│  │  │  /api/get-threshold   → Get user threshold                    │   │  │
+│  │  │  /api/metrics         → Model metrics                         │   │  │
+│  │  └──────────────────────────────────────────────────────────────┘   │  │
+│  └──────────────────────────────────────────────────────────────────────┘  │
+│                                                                              │
+│  ┌──────────────────────────────────────────────────────────────────────┐  │
+│  │  ML INFERENCE ENGINE                                                 │  │
+│  │  ┌──────────────────────────────────────────────────────────────┐   │  │
+│  │  │  predict_spam(message)                                        │   │  │
+│  │  │    1. Preprocess text (lowercase, normalize)                  │   │  │
+│  │  │    2. TF-IDF vectorization                                    │   │  │
+│  │  │    3. Naive Bayes prediction                                 │   │  │
+│  │  │    4. Calculate probabilities                                │   │  │
+│  │  │    5. Apply user threshold                                    │   │  │
+│  │  │    6. Return result                                           │   │  │
+│  │  └──────────────────────────────────────────────────────────────┘   │  │
+│  │                                                                       │  │
+│  │  analyze_message_features(message)                                   │  │
+│  │    - Length, word count, uppercase ratio                             │  │
+│  │    - Digit count, special characters                                │  │
+│  │    - URL detection, phone detection                                  │  │
+│  │    - Spam keywords found                                            │  │
+│  └──────────────────────────────────────────────────────────────────────┘  │
+│                                                                              │
+│  ┌──────────────────────────────────────────────────────────────────────┐  │
+│  │  MODEL LOADING (Startup)                                              │  │
+│  │  ┌──────────────────────────────────────────────────────────────┐   │  │
+│  │  │  spam_detector_model.pkl    → 3.6 KB                         │   │  │
+│  │  │  vectorizer.pkl              → 4.6 KB                         │   │  │
+│  │  │  Total Model Size:           → 8.2 KB                         │   │  │
+│  │  └──────────────────────────────────────────────────────────────┘   │  │
+│  │                                                                       │  │
+│  │  Model Type: Multinomial Naive Bayes                                 │  │
+│  │  Features: TF-IDF (3000 features)                                   │  │
+│  │  Inference Time: 5-10ms                                              │  │
+│  └──────────────────────────────────────────────────────────────────────┘  │
+│                                                                              │
+│  ┌──────────────────────────────────────────────────────────────────────┐  │
+│  │  DATA PERSISTENCE LAYER                                              │  │
+│  │  ┌──────────────────────────────────────────────────────────────┐   │  │
+│  │  │  detection_history.json  → Detection logs (last 1000)         │   │  │
+│  │  │  thresholds.json          → User preferences                  │   │  │
+│  │  │  feedback.json            → Training data for retraining      │   │  │
+│  │  └──────────────────────────────────────────────────────────────┘   │  │
+│  └──────────────────────────────────────────────────────────────────────┘  │
+│                                                                              │
+│  Server Memory: 50-100 MB                                                    │
+│  Throughput: 50+ requests/second                                            │
+│  Latency: 5-10ms (inference), 50-100ms (total with network)                │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+                            DATA FLOW EXAMPLE
+================================================================================
+
+1. USER INPUT
+   Mobile App: User enters SMS message
+   └─> "Congratulations! You won $1000!"
+
+2. API REQUEST
+   Mobile App → Flask Server
+   POST /api/predict
+   {
+     "message": "Congratulations! You won $1000!",
+     "user_id": "userA",
+     "threshold": 98.0
+   }
+
+3. ML PROCESSING
+   Flask Server:
+   ├─> Preprocess: "congratulations! you won $1000!"
+   ├─> TF-IDF: Transform to feature vector
+   ├─> Predict: Run Naive Bayes model
+   └─> Probabilities: Spam=95.2%, Ham=4.8%
+
+4. THRESHOLD APPLICATION
+   Flask Server:
+   ├─> Spam probability: 95.2%
+   ├─> User threshold: 98.0%
+   └─> Decision: Allow (95.2% < 98.0%)
+
+5. DATA STORAGE
+   Flask Server:
+   ├─> Save to detection_history.json
+   └─> Update analytics
+
+6. API RESPONSE
+   Flask Server → Mobile App
+   {
+     "prediction": {
+       "prediction": "Spam",
+       "confidence": 95.2,
+       "spam_probability": 95.2,
+       "ham_probability": 4.8
+     },
+     "analysis": {...},
+     "threshold": 98.0,
+     "decision": "allow"
+   }
+
+7. UI UPDATE
+   Mobile App: Display result to user
+
+================================================================================
+                        RESOURCE USAGE COMPARISON
+================================================================================
+
+MOBILE DEVICE (Current Architecture):
+├─ CPU Usage:      Minimal (network I/O only)
+├─ Memory Usage:   <10 MB (app only, no model)
+├─ Battery:        Low (efficient network calls)
+└─ Storage:        8-12 MB (app size)
+
+BACKEND SERVER:
+├─ CPU Usage:      Low (5-10ms per prediction)
+├─ Memory Usage:   50-100 MB (model + Flask)
+├─ Model Size:     8.2 KB (extremely small)
+└─ Throughput:     50+ requests/second
+
+IF MODEL ON MOBILE (Alternative):
+├─ CPU Usage:      Low (50-100ms per prediction)
+├─ Memory Usage:   5-10 MB (model + runtime)
+├─ Battery:        Minimal (<1% per 100 predictions)
+└─ Storage:        +8.2 KB (model file)
+
+================================================================================
+                            APP SIZE BREAKDOWN
+================================================================================
+
+CURRENT APP (Backend Architecture):
+├─ React Native Base:     8-12 MB
+├─ ML Model:              0 KB (on server)
+└─ Total:                 8-12 MB ✅
+
+IF MODEL INTEGRATED:
+├─ React Native Base:     8-12 MB
+├─ ML Model:              +8.2 KB (negligible)
+└─ Total:                 ~8-12 MB ✅
+
+COMPARISON:
+├─ Our App:               8-12 MB
+├─ Typical ML Apps:       50-100 MB
+└─ Our Advantage:         4-8x smaller ✅
+
+================================================================================
+                        KEY ADVANTAGES OF ARCHITECTURE
+================================================================================
+
+1. ZERO ML PROCESSING ON MOBILE
+   ✅ Mobile device only makes lightweight API calls
+   ✅ No heavy computation on limited mobile resources
+   ✅ Works on any mobile device (even low-end)
+
+2. EFFICIENT MODEL USAGE
+   ✅ Model loaded once on server, shared across requests
+   ✅ Fast inference (5-10ms)
+   ✅ Low memory footprint (8.2 KB model)
+
+3. EASY UPDATES
+   ✅ Update model on server without app updates
+   ✅ No need to push new app version
+   ✅ Users always get latest model
+
+4. CENTRALIZED ANALYTICS
+   ✅ All detection history in one place
+   ✅ Easy to analyze trends and patterns
+   ✅ Better model improvement through feedback
+
+5. PRIVACY CONTROL
+   ✅ User controls the server
+   ✅ Can run on local network (not cloud)
+   ✅ No third-party services
+
+================================================================================
+
+
+

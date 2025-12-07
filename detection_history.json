@@ -1,0 +1,290 @@
+[
+  {
+    "message": "hi you won rupees 1 crore",
+    "prediction": "Ham",
+    "confidence": 83.95,
+    "timestamp": "2025-09-17T00:37:58.562655"
+  },
+  {
+    "message": "hi you won rupees 1 crore.",
+    "prediction": "Ham",
+    "confidence": 83.95,
+    "timestamp": "2025-09-17T00:37:59.595678"
+  },
+  {
+    "message": "good morning",
+    "prediction": "Ham",
+    "confidence": 99.28,
+    "timestamp": "2025-09-19T20:36:58.190458"
+  },
+  {
+    "message": "good morning sa",
+    "prediction": "Ham",
+    "confidence": 99.28,
+    "timestamp": "2025-09-19T20:36:59.643778"
+  },
+  {
+    "message": "Hi good morning you are selected for interview ",
+    "prediction": "Ham",
+    "confidence": 96.63,
+    "timestamp": "2025-09-23T21:20:40.320374"
+  },
+  {
+    "message": "Hi Talentd.in Member,\n\nWe’ve discovered a valuable learning opportunity from Dell Technologies and wanted to share it with you.\n\n🎓 Certificate Included\nComplete this Data Engineering course in around 30 minutes and receive a verified Dell Technologies digital certificate.\n📌 No cost to participate\n⏳ Duration: Approximately 30 minutes\n🎓 Dell-branded digital certificate\n🌐 100% online & self-paced\n🏆 Learn from a global technology leader",
+    "prediction": "Ham",
+    "confidence": 78.89,
+    "timestamp": "2025-09-23T21:22:55.907379"
+  },
+  {
+    "message": "Congratulations you won lottery ticket now you have to submit the following details ",
+    "prediction": "Ham",
+    "confidence": 50.69,
+    "timestamp": "2025-09-23T21:23:50.229726"
+  },
+  {
+    "message": "Congratulations! 🎉 You’ve won a FREE ₹5000 Amazon gift card. Click here to claim now: http://bit.ly/claim-reward",
+    "prediction": "Spam",
+    "confidence": 95.85,
+    "timestamp": "2025-09-23T21:28:14.422514"
+  },
+  {
+    "message": "Hi good morning Kirti ",
+    "prediction": "Ham",
+    "confidence": 99.46,
+    "timestamp": "2025-09-23T22:15:02.889762"
+  },
+  {
+    "message": "Congratulations! 🎉 You’ve won a FREE ₹5000 Amazon gift card. Click here to claim now: http://bit.ly/claim-reward",
+    "prediction": "Spam",
+    "confidence": 95.85,
+    "timestamp": "2025-09-23T22:15:46.096532"
+  },
+  {
+    "message": "Congratulations! 🎉 You’ve won a FREE ₹5000 Amazon gift card. Click here to claim now: http://bit.ly/claim-reward",
+    "prediction": "Spam",
+    "confidence": 95.85,
+    "timestamp": "2025-09-23T22:17:21.674082"
+  },
+  {
+    "message": "Congratulations! 🎉 You’ve won a FREE ₹5000 Amazon gift card. Click here to claim now: http://bit.ly/claim-reward",
+    "prediction": "Spam",
+    "confidence": 95.85,
+    "timestamp": "2025-09-23T22:17:46.012720"
+  },
+  {
+    "message": "Reminder: Your mobile account is eligible for a special cashback offer. Click the link to know more: http://cash-deals.co.in",
+    "prediction": "Spam",
+    "confidence": 83.29,
+    "timestamp": "2025-09-23T22:35:21.123518"
+  },
+  {
+    "message": "Reminder: Your mobile account is eligible for a special cashback offer. ",
+    "prediction": "Spam",
+    "confidence": 55.16,
+    "timestamp": "2025-09-23T22:35:39.322650"
+  },
+  {
+    "message": "Reminder: Your mobile account is eligible for a special cashback offer. ",
+    "prediction": "Spam",
+    "confidence": 55.16,
+    "timestamp": "2025-09-23T22:38:24.958485"
+  },
+  {
+    "message": "Reminder: Your mobile account is eligible for a special cashback offer. Click the link to know more: http://cash-deals.co.in",
+    "prediction": "Spam",
+    "confidence": 83.29,
+    "timestamp": "2025-09-23T22:38:36.556411"
+  },
+  {
+    "message": "Reminder: Your mobile account is eligible for a special cashback offer. Click the link to know more: http://cash-deals.co.in",
+    "prediction": "Spam",
+    "confidence": 83.29,
+    "timestamp": "2025-09-23T22:42:54.972427"
+  },
+  {
+    "message": "Congratulations 🎉 you won 5000 ",
+    "prediction": "Spam",
+    "confidence": 85.62,
+    "timestamp": "2025-09-24T13:02:47.260888"
+  },
+  {
+    "message": "Hii",
+    "prediction": "Ham",
+    "confidence": 86.61,
+    "timestamp": "2025-09-30T02:41:06.150739"
+  },
+  {
+    "message": "Hii congratulations 🎉 you won click on link below ",
+    "prediction": "Spam",
+    "confidence": 74.65,
+    "timestamp": "2025-09-30T02:41:54.012460"
+  },
+  {
+    "message": "Hiii congratulations you won rupees 8 crores ",
+    "prediction": "Spam",
+    "confidence": 67.15,
+    "timestamp": "2025-09-30T02:49:55.957280"
+  },
+  {
+    "message": "Hi congratulations 🎉 you won 1 crore rupees now click on link below https:\\\\",
+    "prediction": "Spam",
+    "confidence": 60.56,
+    "timestamp": "2025-09-30T02:59:37.090482"
+  },
+  {
+    "message": "Hi congratulations 🎉 you won 1 crore rupees now click on link below https:\\\\",
+    "prediction": "Spam",
+    "confidence": 60.56,
+    "timestamp": "2025-09-30T02:59:56.234800"
+  },
+  {
+    "message": "Hi congratulations 🎉 you won 1 crore rupees now click on link below https:\\\\ k",
+    "prediction": "Spam",
+    "confidence": 60.56,
+    "timestamp": "2025-09-30T03:00:09.826478"
+  },
+  {
+    "message": "Hi congratulations 🎉 you won 1 crore rupees now click on link below https:\\\\ k",
+    "prediction": "Spam",
+    "confidence": 60.56,
+    "timestamp": "2025-09-30T03:00:25.940041"
+  },
+  {
+    "message": "Hi congratulations 🎉 you won 1 crore rupees now click on link below https:\\\\ k",
+    "prediction": "Spam",
+    "confidence": 60.56,
+    "timestamp": "2025-09-30T03:00:29.894076"
+  },
+  {
+    "message": "Hi hello how are you ",
+    "prediction": "Ham",
+    "confidence": 97.67,
+    "timestamp": "2025-09-30T03:23:52.491244"
+  },
+  {
+    "message": "Hi hello how are you ",
+    "prediction": "Ham",
+    "confidence": 97.67,
+    "timestamp": "2025-09-30T03:24:24.114266"
+  },
+  {
+    "message": "Ho congratulations 🎉 u won 1 alkh rupees . Click on the below link provided ",
+    "prediction": "Spam",
+    "confidence": 63.64,
+    "timestamp": "2025-09-30T11:55:55.922262"
+  },
+  {
+    "message": "Ho congratulations 🎉 u won 1 alkh rupees . Click on the below link provided ",
+    "prediction": "Spam",
+    "confidence": 63.64,
+    "timestamp": "2025-09-30T11:59:09.757998"
+  },
+  {
+    "message": "Ho congratulations 🎉 u won 1 alkh rupees . Click on the below link provided ",
+    "prediction": "Spam",
+    "confidence": 63.64,
+    "timestamp": "2025-09-30T11:59:22.797010"
+  },
+  {
+    "message": "Ho congratulations 🎉 u won 1 alkh rupees . Click on the below link provided ",
+    "prediction": "Spam",
+    "confidence": 63.64,
+    "timestamp": "2025-09-30T12:05:28.898069"
+  },
+  {
+    "message": "Ho congratulations 🎉 u won 1 alkh rupees . Click on the below link provided ",
+    "prediction": "Spam",
+    "confidence": 63.64,
+    "timestamp": "2025-09-30T21:27:35.650880"
+  },
+  {
+    "message": "Hi congratulations 🎉🎉 u won rupees one crore .click on the link below to get and share your information with us ",
+    "prediction": "Spam",
+    "confidence": 61.45,
+    "timestamp": "2025-09-30T21:28:04.257755"
+  },
+  {
+    "message": "Hii how are you ",
+    "prediction": "Ham",
+    "confidence": 86.61,
+    "timestamp": "2025-09-30T21:29:38.458980"
+  },
+  {
+    "message": "I am fine",
+    "prediction": "Ham",
+    "confidence": 98.27,
+    "timestamp": "2025-09-30T21:29:38.466647"
+  },
+  {
+    "message": "Congratulations 🎉",
+    "prediction": "Spam",
+    "confidence": 52.49,
+    "timestamp": "2025-09-30T21:29:38.466647"
+  },
+  {
+    "message": "Ho congratulations 🎉 u won 1 alkh rupees . Click on the below link provided ",
+    "prediction": "Spam",
+    "confidence": 63.64,
+    "timestamp": "2025-09-30T21:38:57.310391"
+  },
+  {
+    "message": "Hi congratulations 🎉 you won rupees one crore . Click onyne link below ",
+    "prediction": "Spam",
+    "confidence": 60.56,
+    "timestamp": "2025-09-30T21:39:32.719102"
+  },
+  {
+    "message": "Ho congratulations 🎉 u won 1 alkh rupees . Click on the below link provided ",
+    "prediction": "Spam",
+    "confidence": 63.64,
+    "timestamp": "2025-10-02T09:55:36.636850"
+  },
+  {
+    "message": "🎉 Congratulations! You’ve won a free iPhone 15! \nClick here to claim now: http://bit.ly/claim-prize\nHurry, offer valid only today!",
+    "prediction": "Spam",
+    "confidence": 95.17,
+    "timestamp": "2025-10-02T09:56:53.127443"
+  },
+  {
+    "message": "Claim your free lottery prize now: http://scam.link",
+    "prediction": "Spam",
+    "confidence": 97.66,
+    "timestamp": "2025-10-02T09:58:40.214180"
+  },
+  {
+    "message": "Don’t forget we have class at 10 AM tomorrow",
+    "prediction": "Ham",
+    "confidence": 96.82,
+    "timestamp": "2025-10-02T09:58:40.230090"
+  },
+  {
+    "message": "Get rich quick! Invest ₹500 and earn ₹50,000 instantly",
+    "prediction": "Spam",
+    "confidence": 78.42,
+    "timestamp": "2025-10-02T09:58:40.230090"
+  },
+  {
+    "message": "Claim your free lottery prize now: http://scam.link",
+    "prediction": "Spam",
+    "confidence": 97.66,
+    "timestamp": "2025-10-02T10:21:00.822192"
+  },
+  {
+    "message": "Don’t forget we have class at 10 AM tomorrow",
+    "prediction": "Ham",
+    "confidence": 96.82,
+    "timestamp": "2025-10-02T10:21:00.830306"
+  },
+  {
+    "message": "Ho congratulations 🎉 u won 1 alkh rupees . Click on the below link provided ",
+    "prediction": "Spam",
+    "confidence": 63.64,
+    "timestamp": "2025-10-02T10:55:42.043056"
+  },
+  {
+    "message": "Don’t forget we have class at 10 AM tomorrow\n\n",
+    "prediction": "Ham",
+    "confidence": 96.82,
+    "timestamp": "2025-10-02T10:56:10.669388"
+  }
+]

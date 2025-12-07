@@ -1,0 +1,8 @@
+SPAM DETECTOR MODEL INFORMATION
+==================================================
+
+Model Type: MultinomialNB
+Model Parameters: {'alpha': 1.0, 'class_prior': None, 'fit_prior': True, 'force_alpha': 'warn'}
+Classes: [0 1]
+Feature Log Probabilities Shape: (2, 3000)
+Class Log Priors: [-0.14380871 -2.01031406]

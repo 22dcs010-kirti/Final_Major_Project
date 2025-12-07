@@ -1,0 +1,14 @@
+{
+  "type": "MultinomialNB",
+  "parameters": {
+    "alpha": "1.0",
+    "class_prior": "None",
+    "fit_prior": "True",
+    "force_alpha": "warn"
+  },
+  "classes": [
+    0,
+    1
+  ],
+  "n_features": null
+}

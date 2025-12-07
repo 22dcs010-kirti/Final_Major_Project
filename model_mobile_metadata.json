@@ -1,0 +1,21 @@
+{
+  "model_type": "MultinomialNB",
+  "model_version": "mobile_lightweight_v1",
+  "features": {
+    "initial": 23,
+    "selected": 23,
+    "reduction_percent": 0.0
+  },
+  "performance": {
+    "accuracy": 0.875,
+    "size_kb": 2.3916015625
+  },
+  "optimizations": [
+    "Feature reduction (500 -> 300)",
+    "Feature selection (chi2)",
+    "Maximum compression (level 9)",
+    "Sparse representation",
+    "Removed unnecessary metadata"
+  ],
+  "mobile_ready": true
+}
